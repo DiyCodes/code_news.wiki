@@ -26,5 +26,6 @@ Diycode每日精选是一份由Diycode社区发起人在进行维护的技术日
 
 附上往期的一张邮件截图，供大家欣赏。
 ![](http://c.hiphotos.baidu.com/image/pic/item/d01373f082025aaf16d37c0efcedab64024f1a15.jpg)
+图看清的话，可以直接点[这里](http://c.hiphotos.baidu.com/image/pic/item/d01373f082025aaf16d37c0efcedab64024f1a15.jpg)
 
 更多详细内容，请移步 http://diycode.cc/
